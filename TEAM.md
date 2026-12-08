@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | Nguyenvantung04 | | | · Chu trình 1 (gõ), Lab A (bước 1 nguồn gốc & bước 3 thuộc tính), Lab B (bước 9 risk register), chốt kiểm `labkit` & nộp bài |
-| 2 | phamtuan2xx3-alt | | | Chu trình 2 (gõ), Lab A (bước 2, 4, 5 `datasheet.md` & Y5–Y6), Capstone (mục "Quản trị AI" trong `charter-v0.md`) |
-| 3 | BSFactor | | | Chu trình 3 (gõ Y1–Y4), Lab B (bước 7 khảo sát & bước 8 danh mục AI theo luật), chạy script kiểm tra & ghi `ngay-07/lab-7.md` |
+| 1 | Nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Nhóm trưởng · Chu trình 1 (gõ), Lab A (bước 1 nguồn gốc & bước 3 thuộc tính), Lab B (bước 9 risk register), chốt kiểm `labkit` & nộp bài |
+| 2 | phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Chu trình 2 (gõ), Lab A (bước 2, 4, 5 `datasheet.md` & Y5–Y6), Capstone (mục "Quản trị AI" trong `charter-v0.md`) |
+| 3 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chu trình 3 (gõ Y1–Y4), Lab B (bước 7 khảo sát & bước 8 danh mục AI theo luật), chạy script kiểm tra & ghi `ngay-07/lab-7.md` |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Nguyenvantung04
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Thực hiện Chu trình 1 (`ngay-07/vong-doi.csv`), Lab A Bước 1 & 3 (`ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, chạy sinh `ket-qua/so-lieu-datasheet.md`), và Lab B Bước 9 (`ngay-07/risk-register.csv` với 8 rủi ro có bằng chứng số).
+- Điều học được: Bỏ cột nhạy cảm (`gioi_tinh`, `tuoi`, `hon_nhan`) khỏi đặc trưng không tự động làm mô hình hết thiên lệch vì biến đại diện (`ten_dem` V=1.00, `thiet_bi` V=0.33, `nam_kinh_nghiem` thiếu 25% ở Nữ vs 3% ở Nam) vẫn mang thông tin nhạy cảm; cần giữ riêng thuộc tính nhạy cảm để kiểm định công bằng trước khi phát hành.
 
 ### @phamtuan2xx3-alt
 
