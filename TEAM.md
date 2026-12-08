@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | Nguyenvantung04 | | | Nhóm trưởng · Chu trình 1 (gõ), Lab A (bước 1 nguồn gốc & bước 3 thuộc tính), Lab B (bước 9 risk register), chốt kiểm `labkit` & nộp bài |
+| 1 | Nguyenvantung04 | | | · Chu trình 1 (gõ), Lab A (bước 1 nguồn gốc & bước 3 thuộc tính), Lab B (bước 9 risk register), chốt kiểm `labkit` & nộp bài |
 | 2 | phamtuan2xx3-alt | | | Chu trình 2 (gõ), Lab A (bước 2, 4, 5 `datasheet.md` & Y5–Y6), Capstone (mục "Quản trị AI" trong `charter-v0.md`) |
 | 3 | BSFactor | | | Chu trình 3 (gõ Y1–Y4), Lab B (bước 7 khảo sát & bước 8 danh mục AI theo luật), chạy script kiểm tra & ghi `ngay-07/lab-7.md` |
 
