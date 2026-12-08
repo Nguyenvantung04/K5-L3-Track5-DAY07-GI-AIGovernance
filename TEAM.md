@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Gõ và hoàn thiện Chu trình 2 (`ngay-07/su-co.csv`), viết `ngay-07/datasheet.md` (7 mục kèm số liệu thực đo tập `S1B_APP` 977 hồ sơ và kết luận `DUNG_CO_DIEU_KIEN`), bổ sung điều kiện `Y5–Y6` vào `ngay-07/yeu-cau-kiem-duoc.csv`, và hoàn thiện mục "Quản trị AI" trong `capstone/van-hanh/charter-v0.md`.
+- Điều học được: Bỏ trực tiếp cột nhạy cảm như `gioi_tinh` không loại bỏ được thiên lệch vì biến đại diện (`ten_dem` V = 1,00; `thiet_bi` V = 0,33; thiếu `nam_kinh_nghiem` V = 0,30) và chính nhãn quyết định lịch sử vẫn truyền thiên lệch vào mô hình; cần giữ thuộc tính nhạy cảm ở nhánh `KIEM_DINH` riêng để đo công bằng trước phát hành.
 
 ### @BSFactor
 
