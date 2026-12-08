@@ -1,8 +1,4 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
 S1A_APP,LOAI,Điều khoản chỉ ghi chung "cải thiện dịch vụ" không có ô đồng ý riêng cho huấn luyện AI (Luật 91/2025 Điều 9),,Không dùng cho huấn luyện mô hình
 S1B_APP,DUNG_CO_DIEU_KIEN,Có ô đồng ý riêng không bật sẵn cho huấn luyện mô hình (Luật 91/2025 Điều 9); lọc bỏ hồ sơ đã phản đối (NĐ 356/2025 Điều 5),phan_doi_huan_luyen=co,Chỉ giữ ứng viên đồng ý và chưa phản đối
 S2_MOI_GIOI,LOAI,Dữ liệu mua không rõ cơ sở pháp lý và vi phạm cấm mua bán dữ liệu cá nhân (Luật 91/2025 Điều 7); nhãn do bên thứ ba tự gán,,Loại hoàn toàn khỏi tập huấn luyện

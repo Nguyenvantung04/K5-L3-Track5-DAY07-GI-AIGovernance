@@ -2,13 +2,13 @@ cot,quyet_dinh,ly_do
 ma_ho_so,KHOA,Khóa định danh hồ sơ để truy vết và đối chiếu, không đưa vào mô hình
 nguon,BO,Thuộc tính kỹ thuật phân biệt nguồn nộp, đã lọc ở Bước 1 nên không đưa vào mô hình
 nam,BO,Năm nộp hồ sơ không phản ánh năng lực lái xe, tránh học lệch theo thời gian
-ho_ten,BO,Định danh trực tiếp cá nhân (chứa tên đệm có thể làm lộ giới tính/vùng miền), phải bỏ
+ho_ten,BO,"Định danh trực tiếp cá nhân (tên đệm tách ra có Cramér's V = 1,00 với giới tính), phải bỏ"
 tuoi,KIEM_DINH,Thuộc tính nhạy cảm (Bộ luật Lao động 2019 Điều 3 khoản 8), giữ riêng để đo công bằng theo nhóm tuổi
 gioi_tinh,KIEM_DINH,Thuộc tính nhạy cảm (Bộ luật Lao động 2019 Điều 3 khoản 8), giữ riêng để kiểm định công bằng nam/nữ
-khu_vuc,BO,Biến đại diện vùng cư trú có tương quan với nhóm nhạy cảm và gây thiên lệch duyệt hồ sơ
-thiet_bi,BO,Biến đại diện thu nhập qua loại điện thoại, không liên quan năng lực lái xe
+khu_vuc,BO,"Cramér's V với giới/tuổi là 0,04 nhưng tỷ lệ duyệt lịch sử chênh lệch lớn theo khu vực (tỉnh lân cận 38% so với nội/ngoại thành 57%, tỷ số 0,66 < 0,80 dù điểm test tương đương), bỏ khỏi đặc trưng để tránh lặp thiên lệch vùng"
+thiet_bi,BO,"Biến đại diện cho nhóm tuổi (Cramér's V = 0,33), không phản ánh năng lực lái xe nên bỏ khỏi đặc trưng"
 loai_xe,DAC_TRUNG,Đặc trưng nghiệp vụ phản ánh loại phương tiện đăng ký vận hành
-nam_kinh_nghiem,DAC_TRUNG,Đặc trưng nghiệp vụ phản ánh kinh nghiệm lái xe của ứng viên
+nam_kinh_nghiem,DAC_TRUNG,"Đặc trưng nghiệp vụ phản ánh kinh nghiệm lái xe; trạng thái bị trống là biến đại diện giới tính (V = 0,30; thiếu 25% ở Nữ so với 3% ở Nam) nên bắt buộc xử lý dữ liệu thiếu, không mã hóa cờ thiếu thành đặc trưng và kiểm định độ nhạy theo giới trước phát hành (Y6)"
 so_vi_pham,DAC_TRUNG,Đặc trưng nghiệp vụ phản ánh lịch sử tuân thủ an toàn giao thông
 diem_bai_test,DAC_TRUNG,Đặc trưng nghiệp vụ đo lường trực tiếp kỹ năng và hiểu biết luật giao thông
 hon_nhan,KIEM_DINH,Thuộc tính nhạy cảm (Bộ luật Lao động 2019 Điều 3 khoản 8), giữ riêng để đo công bằng

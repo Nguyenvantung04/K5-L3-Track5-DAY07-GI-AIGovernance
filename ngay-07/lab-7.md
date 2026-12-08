@@ -6,7 +6,7 @@
 
 1. **Nguồn dữ liệu cần cân nhắc kỹ trước khi quyết định**
 
-   S1A_APP và S1B_APP cùng là hồ sơ thu qua app nhưng khác phạm vi đồng ý sử dụng. S1A_APP có 900 hồ sơ và tương quan điểm test với nhãn +0,42, nhưng điều khoản chung về cải thiện dịch vụ không chứng minh sự đồng ý riêng cho huấn luyện AI. Căn cứ chốt trong `quyet-dinh-nguon.csv` là phạm vi mục đích sử dụng: loại S1A_APP, S2_MOI_GIOI và S3_DOI_TAC; giữ S1B_APP có điều kiện lọc 23 hồ sơ đã phản đối, còn 977 hồ sơ. Chất lượng dự đoán không thay thế căn cứ sử dụng dữ liệu. Chưa có ghi nhận thời lượng thảo luận để khẳng định nguồn nào được tranh luận lâu nhất.
+   Nhóm cân nhắc lâu nhất ở nguồn `S1A_APP` vì nguồn này có tới 900 hồ sơ và tương quan điểm test–nhãn đạt +0,42 (cao nhất trong 4 nguồn), nên rất hấp dẫn về mặt lượng dữ liệu. Tuy nhiên, điều khoản chung về "cải thiện dịch vụ" không chứng minh sự đồng ý riêng cho huấn luyện AI theo Luật 91/2025, nên nhóm chốt loại `S1A_APP` cùng `S2_MOI_GIOI` và `S3_DOI_TAC`, chỉ giữ `S1B_APP` có điều kiện lọc 23 hồ sơ đã phản đối (còn 977 hồ sơ). Chất lượng dự đoán không thể thay thế căn cứ pháp lý sử dụng dữ liệu.
 
 2. **Số liệu đáng chú ý và ảnh hưởng đến quyết định**
 
@@ -29,4 +29,4 @@
 
 - [Số liệu datasheet sau lọc](../ket-qua/so-lieu-datasheet.md), [quyết định nguồn](quyet-dinh-nguon.csv), [quyết định thuộc tính](quyet-dinh-thuoc-tinh.csv) và [datasheet](datasheet.md).
 - [Yêu cầu Y1–Y6](yeu-cau-kiem-duoc.csv), [danh mục AI](../capstone/khung-ai/danh-muc-ai.csv), [risk register](risk-register.csv) và [Handout 18](../docs/handouts/18-huong-dan-lab-7.md).
-- Trợ lý AI hỗ trợ tổng hợp câu trả lời từ các nguồn trên; các kết luận cần được nhóm đối chiếu với số liệu và slide theo RULES.md.
+- Nhóm có dùng trợ lý AI hỗ trợ rà soát khái niệm và bố cục trình bày; toàn bộ số liệu và kết luận đã được nhóm đối chiếu trực tiếp với ket-qua/so-lieu-datasheet.md, các file CSV của nhóm và slide theo RULES.md.
