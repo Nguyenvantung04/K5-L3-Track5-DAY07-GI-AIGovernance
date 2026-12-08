@@ -39,7 +39,7 @@
 
 ## 4. Phân mảng phụ trách sâu (Lab A · Lab B · Capstone)
 
-### `@Nguyenvantung04` (Nhóm trưởng) — Điều phối, Chu trình 1, Lab A (Bước 1 & 3), Lab B (Bước 9) & Chốt nộp
+### `@Nguyenvantung04` — Điều phối, Chu trình 1, Lab A (Bước 1 & 3), Lab B (Bước 9) & Chốt nộp
 - **Điều phối & Kiểm tra:** Chạy `python3 check_setup.py`, cập nhật `TEAM.md`, rà soát xung đột nhánh `main`, chạy `python3 -m labkit` (mốc Lab 7) và `python3 -m labkit --capstone` chốt nộp.
 - **Chu trình 1:** Gõ `ngay-07/vong-doi.csv` (đặt 8 kiểm soát Ngày 3–6 lên 7 giai đoạn vòng đời AI).
 - **Lab A · Bước 1 (`ngay-07/quyet-dinh-nguon.csv`):** Đánh giá 4 nguồn dữ liệu (`DUNG`, `DUNG_CO_DIEU_KIEN`, `LOAI`) kèm căn cứ nguồn gốc/pháp lý.
