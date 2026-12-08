@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm GI
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–6 từ fork Ngày 6, kể cả phần sửa theo phản hồi Checkpoint 1. Ngày 7 điền mục "Quản trị AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -68,7 +68,12 @@
 
 ## Quản trị AI
 
-Điền ở Ngày 7.
+- Số hệ thống AI trong danh mục, số hệ thống tác động cao, hệ thống ưu tiên quản trị trước và vì sao: Danh mục AI ([danh-muc-ai.csv](../khung-ai/danh-muc-ai.csv)) gồm 10 hệ thống AI đang vận hành/đề xuất tại CaseCo (6 hệ thống AI chính thức từ danh sách tính năng và 4 công cụ shadow AI phát hiện qua khảo sát 14 phản hồi), trong đó các hệ thống tác động nội bộ mức CAO gồm DriverFast, Phát hiện cuốc xe gian lận, Điểm an toàn lái xe (SafeScore) và nhóm shadow AI xử lý dữ liệu cá nhân/hợp đồng. CaseCo ưu tiên quản trị trước **DriverFast** (tác động trực tiếp sinh kế ứng viên, tập dữ liệu có thiên lệch theo khu vực 0,66 và tuổi 0,77 dù mức theo QĐ 33/2026 & NĐ 142/2026 là `THAP`) và khoanh vùng ngay 4 công cụ **shadow AI** có nguy cơ rò rỉ dữ liệu khách hàng, nhân sự, hợp đồng và mã nguồn.
+- Kiểm soát của quản trị dữ liệu (Ngày 3–6) được dùng lại ở giai đoạn nào của vòng đời AI: Các kiểm soát K1–K8 ([vong-doi.csv](../../ngay-07/vong-doi.csv)) được tái sử dụng trực tiếp tại `DINH_HINH` (cơ sở pháp lý K6, DPIA K7), `DU_LIEU` (catalog/lineage K1, chất lượng K2, phân loại trường K3, đồng ý theo mục đích K6, quyền phản đối/xóa K8), `XAY_DUNG` (lineage đặc trưng K1, ma trận truy cập K4), `TRIEN_KHAI` (truy cập K4, quyền phản đối K8) và `THU_HOI` (lịch lưu giữ & tiêu hủy có bằng chứng K5).
+- Kiểm soát mới riêng cho AI và giai đoạn của nó: Bổ sung kiểm soát lấp hai giai đoạn trống là `KIEM_DINH` (kiểm định công bằng theo nhóm với tỷ số duyệt ≥ 0,80, chặn biến đại diện Cramér's V ≥ 0,20, kiểm định ảo giác/tình huống biên trước phát hành) và `GIAM_SAT` (giám sát trôi dạt dữ liệu/mô hình, theo dõi tỷ lệ khiếu nại và tỷ lệ con người đảo quyết định định kỳ khi vận hành thực tế).
+- Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: Mọi tập dữ liệu trước khi đưa vào huấn luyện đều bắt buộc có datasheet đủ 7 mục với số liệu thực đo (`ket-qua/so-lieu-datasheet.md`, mẫu tại [datasheet.md](../../ngay-07/datasheet.md)); quyền phê duyệt datasheet thuộc về **Trưởng phòng nghiệp vụ sở hữu hệ thống** (ví dụ Trưởng phòng Tuyển dụng tài xế cho DriverFast) phối hợp Pháp chế/Nhân sự bảo vệ DLCN, không giao cho Data Engineering hay IT.
+- Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: Các thuộc tính được bảo vệ theo Bộ luật Lao động 2019 khoản 8 Điều 3 (`gioi_tinh`, `tuoi`, `hon_nhan`) không được đưa vào đặc trưng mô hình mà tách sang nhánh `KIEM_DINH` ([quyet-dinh-thuoc-tinh.csv](../../ngay-07/quyet-dinh-thuoc-tinh.csv)) để đo công bằng; đồng thời loại bỏ biến định danh/biến đại diện mạnh (`ho_ten` có `ten_dem` V = 1,00; `thiet_bi` V = 0,33) và xử lý chênh lệch thiếu dữ liệu `nam_kinh_nghiem` (Nữ 25% so với Nam 3%, V = 0,30).
+- Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): Chuyển hóa bốn nguyên tắc OECD cốt lõi (`QUYEN_CON_NGUOI`, `MINH_BACH`, `AN_TOAN`, `TRACH_NHIEM`) cùng hai điều kiện ràng buộc rút từ datasheet (`Y5`, `Y6`, mở rộng sang `TANG_TRUONG_BAO_TRUM`) trong [yeu-cau-kiem-duoc.csv](../../ngay-07/yeu-cau-kiem-duoc.csv) thành yêu cầu có chỉ số định lượng, ngưỡng số (ví dụ tỷ số duyệt ≥ 0,80, Cramér's V < 0,20, 100% hồ sơ phản đối được lọc), dữ liệu kiểm, owner là chức danh nghiệp vụ (`Trưởng phòng Tuyển dụng tài xế`) và nhịp kiểm định kỳ (`MOI_PHIEN_BAN`, `HANG_THANG`, `MOI_QUYET_DINH`).
 
 > Thay dòng "Điền ở Ngày 7." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
