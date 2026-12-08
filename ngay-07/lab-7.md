@@ -1,6 +1,6 @@
 # Lab 7: ghi chép của nhóm
 
-**Nhóm:** GI
+**Nhóm:** GI   **Thành viên có mặt:** @Nguyenvantung04, @phamtuan2xx3-alt, @BSFactor
 
 ## Bốn câu hỏi
 
