@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @BSFactor
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thiện Y1–Y4 trong `ngay-07/yeu-cau-kiem-duoc.csv` với chỉ số, ngưỡng, dữ liệu, owner và tần suất kiểm tra; phân loại 14 phản hồi khảo sát, nhận diện 4 công cụ shadow AI và bổ sung danh mục AI cùng mức rủi ro sơ bộ. Chạy các script kiểm tra và hoàn thiện câu trả lời trong `ngay-07/lab-7.md` theo số liệu 977 hồ sơ sau lọc.
+- Điều học được: Nguyên tắc AI chỉ kiểm tra được khi chuyển thành yêu cầu có chỉ số và ngưỡng cụ thể. Mức rủi ro theo luật và tác động nội bộ cần đánh giá riêng: DriverFast được xếp sơ bộ `THAP` theo phạm vi trong bài nhưng vẫn có tác động `CAO` đến cơ hội việc làm, nên cần kiểm định công bằng, người có quyền xem lại và cơ chế khiếu nại.
